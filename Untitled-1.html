@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+    <meta charset="utf-8">
+    <title>世界一甘いお店</title>
+    <link rel="stylesheet" href="cytech04.css">
+</head>
+
+<body>
+    <div id="header">
+        <h2>世界一甘いお店</h2>
+    </div>
+
+    <div class="container">
+    <div id="main">
+        <ul style="margin: 0px 5px 20px 20px;">
+        <li><a href="https://treaturself.store/">トップ</a></li>
+        <li><a href="https://treaturself.store/">新着情報</a></li>
+        <li><a href="https://treaturself.store/">おすすめのスイーツ</a></li>
+        <li><a href="https://treaturself.store/">お問い合わせ</a></li>
+        </ul>
+        </div>
+<br>
+
+<div id="aside">
+    <aside>
+    <table border="2" style="margin: 10px 18px 10px 2px;">
+    <tr>
+        <th>お名前</th>
+        <td><input type="text" id="name" name="name" style="width: 90%;"></td>
+    </tr>
+    <tr>
+        <th>お近くのお店</th>
+        <td>
+            <select name="prefecture">
+                <option value="hokkaido・tohoku">北海道・東北</option>
+                <option value="kanto">関東</option>
+                <option value="tyubu">中部</option>
+                <option value="kansai">関西</option>
+                <option value="chugoku・shikoku">中国・四国</option>
+                <option value="kyusyu・okinawa">九州・沖縄</option>
+            </select>              
+        </td>
+    </tr>
+    <tr>
+        <th>電話</th>
+        <td><input type="text" id="number" name="number" style="width: 98%;"></td>
+    </tr>
+    <tr>
+        <th>電話番号</th>
+    <td><input type="number" id="number" name="number"  maxlength="60" style="width: 98%;"></td>
+    </tr>
+    <tr>
+        <th>メールアドレス</th>
+        <td><input type="email" id="email" name="email" maxlength="60" style="width: 98%;"></td>
+    </tr>
+    <tr>
+        <th>お問い合わせ種別</th>
+        <td>
+            <input type="radio" name="お問い合わせ種別">
+            <label>商品について</label>
+            <input type="radio" name="お問い合わせ種別">
+            <label>従業員について</label>
+        </td>
+    </tr>
+    <tr>
+        <th>お問い合わせ内容</th>  
+        <td><textarea cols="30" rows="5" maxlength="150" style="font-family: 'MS ゴシック', monospace; width: 30em; resize: none; ime-mode: active;" placeholder="詳細を入力してください"></textarea></td>
+    </tr>
+</table>
+<button type="submit">送信</button>
+</div>
+</div>
+
+<div id="footer"></div>
