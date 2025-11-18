@@ -15,6 +15,23 @@ body {
     background-color: #fcf570;
     }
 
+input[type="text"],
+input[type="email"],
+input[type="number"], {
+    width: 40ch;
+    max-width: 40ch;
+    min-width: 40ch;
+    }
+    
+td {
+    white-space: nowrap;
+    }
+    
+table {
+    width: auto;
+    }
+    
+
 .container {
     display: flex;
     }
